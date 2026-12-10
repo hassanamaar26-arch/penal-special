@@ -58,7 +58,7 @@ jobs:
           [ -f penal-special.apk ] && cp penal-special.apk out/ || true
           ls -la out
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v5
         with:
           name: penal-special-apk
           path: out/*.apk
