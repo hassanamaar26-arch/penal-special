@@ -1,0 +1,6 @@
+{
+  "appId": "io.github.hassanamaar26.penalspecial",
+  "appName": "العقوبات الخاص",
+  "webDir": "app",
+  "android": { "backgroundColor": "#1b2f4e" }
+}

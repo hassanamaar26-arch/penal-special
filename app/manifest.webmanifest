@@ -1,0 +1,21 @@
+{
+  "name": "العقوبات الخاص بالقصص",
+  "short_name": "العقوبات الخاص",
+  "description": "قانون العقوبات العراقي، القسم الخاص: دروس بالقصص، واختبارات، ومراجعة ذكية، ومدرّب تكييف، وامتحان شامل. إعداد: محمد الزمو",
+  "lang": "ar",
+  "dir": "rtl",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f6f3ec",
+  "theme_color": "#1b2f4e",
+  "categories": ["education"],
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable"},
+    {"src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
